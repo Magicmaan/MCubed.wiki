@@ -1,1 +1,1 @@
-Camera placeholder
+![](https://raw.githubusercontent.com/Magicmaan/MCubed/refs/heads/main/src/docs/images/camera_view.png)
