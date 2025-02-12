@@ -21,6 +21,6 @@ Values can be individually typed into the vectors to set them.
 
 #### Math
 Vector / Value entries support basic math operations including addition / subtraction, multiplication / division
- * tip, write just the math operation to use the current value
+ > Tip write just the math operation to use the current value
 
 
