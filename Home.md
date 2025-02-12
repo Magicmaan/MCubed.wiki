@@ -2,6 +2,10 @@ MCubed is a cube-based modelling program written with React and Three.js, simila
 
 ##
 
+To create a new model, press Cube Model on the startup screen
+To import a bbmodel, press import and select the file
+
+
 ## Table Of Contents
  * [Input](https://github.com/Magicmaan/MCubed/wiki/Input)
  * [Camera](https://github.com/Magicmaan/MCubed/wiki/Camera)
