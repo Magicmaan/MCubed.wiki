@@ -17,8 +17,8 @@ Movement and transformations are handled through either the Pivot Control tool i
 
 ***
 ### Cube Part View
-Values can be individually typed into the vectors to set them.
-
+ * Values can be typed into.
+ * Values can be incremented using ↑ ↓
 #### 
 
 #### Math
