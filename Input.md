@@ -1,5 +1,8 @@
 Movement and transformations are handled through either the Pivot Control tool inside the viewport, or the Cube Part view on the left panel.
 
+Cubes can be deleted by pressing Delete or using context menu.
+Cubes can be added through the Model Part View Panel
+
 ![pivot tool](https://raw.githubusercontent.com/Magicmaan/MCubed/refs/heads/main/src/docs/images/pivot_tool.png)
 
 ***
