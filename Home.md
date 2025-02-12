@@ -3,7 +3,7 @@ MCubed is a cube-based modelling program written with React and Three.js, simila
 ##
 
 ## Table Of Contents
- * [Movement](https://github.com/Magicmaan/MCubed/wiki/Movement)
+ * [Input](https://github.com/Magicmaan/MCubed/wiki/Input)
  * [Camera](https://github.com/Magicmaan/MCubed/wiki/Camera)
  * [Panels](https://github.com/Magicmaan/MCubed/wiki/Panels)
  * [Accessibility](https://github.com/Magicmaan/MCubed/wiki/Accessibility)
