@@ -13,6 +13,7 @@ Cubes can be added through the Model Part View Panel
 
 ### Adjustments
  > The increment is changed by holding down the modifier key
+
 | Action   | Normal | Shift | Ctrl |
 |----------|-----------|-------|------|
 | Move     | 1         | 0.5   | 0.1  |
