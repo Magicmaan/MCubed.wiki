@@ -7,7 +7,7 @@ To import a bbmodel, press import and select the file
 
 
 ## Table Of Contents
- * [Input](https://github.com/Magicmaan/MCubed/wiki/Input)
+ * [Controls](https://github.com/Magicmaan/MCubed/wiki/Controls)
  * [Camera](https://github.com/Magicmaan/MCubed/wiki/Camera)
  * [Panels](https://github.com/Magicmaan/MCubed/wiki/Panels)
  * [Accessibility](https://github.com/Magicmaan/MCubed/wiki/Accessibility)
